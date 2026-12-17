@@ -1054,6 +1054,20 @@
     "notes": "Born at University of Montevideo; Uruguay's first quantum startup; partners include Kipu Quantum."
   },
   {
+    "name": "QuantumGenie",
+    "website": "https://quantumgenie.ai",
+    "hq_country": "United States",
+    "hq_city": "New York",
+    "founded": "2025",
+    "category": "Quantum Security & Post-Quantum Cryptography",
+    "subsector": "PQC discovery, CBOM & migration",
+    "modality": "",
+    "company_type": "startup",
+    "status": "active",
+    "description": "End-to-end PQC migration: discovery, attribution, migration and posture management, with endpoint agents and a day-one CBOM.",
+    "notes": "100+ agentless connectors; on AWS, Microsoft, Google Cloud, VS Code and Splunkbase marketplaces; PKI Consortium member; deployed at two banks and a government entity (Abu Dhabi, Dubai)."
+  },
+  {
     "name": "QuantumTX (Quantum Technology Exchange)",
     "website": "https://www.quantumtx.com.au",
     "hq_country": "Australia",
