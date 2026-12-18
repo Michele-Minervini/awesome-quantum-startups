@@ -2,7 +2,7 @@
 
 > A curated directory of companies building quantum technology: quantum computing, sensing, communication, security, and the components that make it all work.
 
-**723 organizations** tracked across **8 sectors** and **40 countries**. Last updated: 2026-12-17.
+**723 organizations** tracked across **8 sectors** and **40 countries**. Last updated: 2026-12-18.
 
 This list covers pure-play startups and scale-ups, publicly traded quantum companies (marked 📈), university spin-outs, and the quantum divisions of large technology and enterprise organizations (listed separately). It is auto-generated from [`data/startups.json`](data/startups.json); see [Contributing](#contributing) to add or fix an entry.
 
@@ -458,7 +458,7 @@ Post-quantum cryptography, quantum-safe security, and quantum random number gene
 | [Quantum eMotion](https://www.quantumemotion.com/) 📈 | Montreal, Canada | 2013 | QRNG hardware & quantum-safe security | Semiconductor (quantum-tunneling) QRNG chip hardware and quantum-safe security software. |
 | [Quantum Knight](https://www.quantumknight.io) | Palo Alto, United States | 2023 | Embeddable PQC | Lightweight embeddable PQC encryption SDK (CLEAR) for federal, defense and critical systems. |
 | [Quantum Xchange](https://quantumxc.com) | Bethesda, Maryland, United States | 2018 | Quantum-safe key delivery / crypto-agility | Phio TX key-delivery and CipherInsights platform for quantum-safe (QKD + PQC) crypto management. |
-| [QuantumGenie](https://quantumgenie.ai) | New York, United States | 2025 | PQC discovery, CBOM & migration | End-to-end PQC migration: discovery, attribution, migration and posture management, with endpoint agents and a day-one CBOM. |
+| [QuantumGenie](https://quantumgenie.ai) | New York, United States | 2025 | PQC discovery, CBOM & migration | Post-quantum migration software that finds cryptographic assets, builds a cryptographic bill of materials (CBOM), and plans remediation. |
 | [QuantumNova Cybersecurity](https://quantumnova.com) | Oliveira do Hospital, Portugal | 2023 | Post-quantum cryptography | Portuguese deep-tech startup building NIST-aligned post-quantum cryptography products and quantum-safe VPN (QS-P Network). |
 | [Quantumz.io](https://quantumz.io) | Warsaw, Poland | 2022 | Quantum cybersecurity | Polish quantum-tech company focused on post-quantum cryptography and secure communications. |
 | [QuBalt](https://www.qubalt.de) | Hamburg, Germany | 2015 | Cryptanalysis-secure crypto | Quantum- and cryptanalysis-secure cryptographic solutions for automotive, aerospace and defense. |

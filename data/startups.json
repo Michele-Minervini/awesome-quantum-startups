@@ -1064,8 +1064,8 @@
     "modality": "",
     "company_type": "startup",
     "status": "active",
-    "description": "End-to-end PQC migration: discovery, attribution, migration and posture management, with endpoint agents and a day-one CBOM.",
-    "notes": "100+ agentless connectors; on AWS, Microsoft, Google Cloud, VS Code and Splunkbase marketplaces; PKI Consortium member; deployed at two banks and a government entity (Abu Dhabi, Dubai)."
+    "description": "Post-quantum migration software that finds cryptographic assets, builds a cryptographic bill of materials (CBOM), and plans remediation.",
+    "notes": "Founded by Srijan Dhare; QuantumGenie Inc. is a Delaware C-corp. PKI Consortium member since 2026. Submitted by the founder via PR #3."
   },
   {
     "name": "QuantumTX (Quantum Technology Exchange)",
